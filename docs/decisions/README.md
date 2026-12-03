@@ -19,6 +19,7 @@ format. Each record explains a decision and the reasoning behind it.
 | [0002](0002-require-manual-database-migrations.md)           | Require Manual Database Migrations           | 2026-09-25 |
 | [0003](0003-remove-file-reference-tracking.md)               | Remove File Reference Tracking               | 2026-10-06 |
 | [0004](0004-record-run-provenance-with-database-triggers.md) | Record Run Provenance with Database Triggers | 2026-11-13 |
+| [0005](0005-separate-works-from-source-records.md)           | Separate Works from Source Records           | 2026-11-23 |
 
 ## Writing guidelines
 
