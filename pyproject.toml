@@ -231,3 +231,7 @@ cmd = "scrapy crawl {{ spider }} -a authors=\"{{ authors }}\""
 [tool.pixi.tasks.search-terms]
 args = ["spider", "terms", "page"]
 cmd = "scrapy crawl {{ spider }} -a page={{ page }} -a terms=\"{{ terms }}\""
+
+[tool.codespell]
+# VoR: Version of Record (NISO JAV), not a typo for "for"
+ignore-words-list = "vor"
